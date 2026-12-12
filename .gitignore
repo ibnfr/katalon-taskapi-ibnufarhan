@@ -1,0 +1,10 @@
+Libs/
+bin/
+Reports/
+.cache/
+.classpath
+.project
+.settings/
+build/
+*.log
+settings/internal/

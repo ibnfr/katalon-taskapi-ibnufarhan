@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>POST buku dengan pageCount berupa teks: status 400 Bad Request.</description>
+   <name>TC007_POST_Book_Invalid_PageCount</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>874b3edf-3dee-4999-95d3-ed852c145bbb</testCaseGuid>
+   <variable>
+      <defaultValue>'Buku Invalid'</defaultValue>
+      <description></description>
+      <id>75e5d2f6-3abd-46e4-a35d-a009c2085403</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+   <variable>
+      <defaultValue>'seratus'</defaultValue>
+      <description></description>
+      <id>0b805524-46c0-402f-a84e-29a5ca892beb</id>
+      <masked>false</masked>
+      <name>pageCount</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>PUT update author id 5: status 200 dan data response sesuai data baru.</description>
+   <name>TC010_PUT_Update_Author</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f91fdc88-1fc0-4675-aa8d-3341f8b259c6</testCaseGuid>
+   <variable>
+      <defaultValue>5</defaultValue>
+      <description></description>
+      <id>d6626038-e648-4bcb-b7e5-de43622c8e81</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>2</defaultValue>
+      <description></description>
+      <id>75962a56-fe72-481e-ab18-cf5267eecd4a</id>
+      <masked>false</masked>
+      <name>idBook</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ibnu Updated'</defaultValue>
+      <description></description>
+      <id>d79aa22e-e087-4430-9bf1-a10a7fc7b3dd</id>
+      <masked>false</masked>
+      <name>firstName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Farhan Updated'</defaultValue>
+      <description></description>
+      <id>943dc9a7-735b-4d22-bde1-b9afe021a16e</id>
+      <masked>false</masked>
+      <name>lastName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>POST buku baru: status 200 dan data response sama dengan request.</description>
+   <name>TC003_POST_Create_Book</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c9d33503-bdaa-47eb-b55b-fb72b677376e</testCaseGuid>
+   <variable>
+      <defaultValue>201</defaultValue>
+      <description></description>
+      <id>2922c52b-c608-4b92-b27d-6c9916871afd</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>'Belajar Katalon API'</defaultValue>
+      <description></description>
+      <id>66cb0330-0e74-4b6d-af6d-0c4ee54e5880</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+   <variable>
+      <defaultValue>'Buku latihan API automation'</defaultValue>
+      <description></description>
+      <id>0626bfef-aba6-4043-b274-bab5c1b046cf</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>250</defaultValue>
+      <description></description>
+      <id>8b1485f0-39bc-4f4d-a0a8-f19da39d08c1</id>
+      <masked>false</masked>
+      <name>pageCount</name>
+   </variable>
+   <variable>
+      <defaultValue>'GET, POST, PUT, DELETE'</defaultValue>
+      <description></description>
+      <id>57fb5a5c-c38a-450a-a0c8-432ea62aea2f</id>
+      <masked>false</masked>
+      <name>excerpt</name>
+   </variable>
+   <variable>
+      <defaultValue>'2026-12-10T00:00:00Z'</defaultValue>
+      <description></description>
+      <id>5a8baad0-09f3-484c-a5bb-387a47085395</id>
+      <masked>false</masked>
+      <name>publishDate</name>
+   </variable>
+</TestCaseEntity>

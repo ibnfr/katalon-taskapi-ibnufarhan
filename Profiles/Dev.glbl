@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>Dev</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Base URL FakeRESTApi (Dev)</description>
+      <initValue>'https://fakerestapi.azurewebsites.net'</initValue>
+      <name>baseUrl</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Batas waktu response (ms) yang dianggap lolos</description>
+      <initValue>5000</initValue>
+      <name>maxResponseTime</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Nama environment aktif, dicetak di log</description>
+      <initValue>'Dev'</initValue>
+      <name>environment</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

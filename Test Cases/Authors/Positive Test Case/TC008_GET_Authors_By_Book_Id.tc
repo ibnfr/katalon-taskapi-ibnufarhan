@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>GET author berdasarkan idBook: semua item punya idBook yang sama.</description>
+   <name>TC008_GET_Authors_By_Book_Id</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9de715e2-fc78-468e-93df-ac5e8e0dba09</testCaseGuid>
+   <variable>
+      <defaultValue>1</defaultValue>
+      <description></description>
+      <id>1868707b-8863-482d-9dbf-51eea35e5f04</id>
+      <masked>false</masked>
+      <name>idBook</name>
+   </variable>
+</TestCaseEntity>

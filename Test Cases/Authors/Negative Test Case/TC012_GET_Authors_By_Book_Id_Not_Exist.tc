@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>GET author untuk idBook yang tidak ada: status 200 dengan list kosong.</description>
+   <name>TC012_GET_Authors_By_Book_Id_Not_Exist</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6744bee6-c077-4555-bb6f-985d6973540b</testCaseGuid>
+   <variable>
+      <defaultValue>99999</defaultValue>
+      <description></description>
+      <id>08321bb8-3042-4b5a-bf03-1a7616401e8b</id>
+      <masked>false</masked>
+      <name>idBook</name>
+   </variable>
+</TestCaseEntity>

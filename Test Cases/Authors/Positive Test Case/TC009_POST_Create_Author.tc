@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>POST author baru: status 200 dan data response sesuai request.</description>
+   <name>TC009_POST_Create_Author</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8b95ce4d-3953-41e8-b4a5-5e603a7c3565</testCaseGuid>
+   <variable>
+      <defaultValue>601</defaultValue>
+      <description></description>
+      <id>91870d65-0a00-461e-8e41-0b4e88ac0a29</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>1</defaultValue>
+      <description></description>
+      <id>e076706a-4c8b-4e27-be51-b950f0521f7b</id>
+      <masked>false</masked>
+      <name>idBook</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ibnu'</defaultValue>
+      <description></description>
+      <id>e435b94e-2777-403d-b57f-6ef65df55376</id>
+      <masked>false</masked>
+      <name>firstName</name>
+   </variable>
+   <variable>
+      <defaultValue>'Farhan'</defaultValue>
+      <description></description>
+      <id>9b23dcaf-5126-4c1c-9f35-ab280d513dde</id>
+      <masked>false</masked>
+      <name>lastName</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>PUT update buku id 10: status 200 dan data response sesuai data baru.</description>
+   <name>TC004_PUT_Update_Book</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1623a94e-6859-433e-a0c2-3620cf882ffd</testCaseGuid>
+   <variable>
+      <defaultValue>10</defaultValue>
+      <description></description>
+      <id>5d717366-fba5-4a81-a4c9-31bfe6f846e1</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>'Book 10 - Updated'</defaultValue>
+      <description></description>
+      <id>17d7c04b-67ed-4572-a042-db42f6613a1d</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+   <variable>
+      <defaultValue>'Deskripsi sudah diupdate'</defaultValue>
+      <description></description>
+      <id>499297a7-6993-460c-92a7-3c48a8f50265</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>1500</defaultValue>
+      <description></description>
+      <id>95503001-ebfa-495e-9fab-faa92cf977ff</id>
+      <masked>false</masked>
+      <name>pageCount</name>
+   </variable>
+   <variable>
+      <defaultValue>'Excerpt baru'</defaultValue>
+      <description></description>
+      <id>ba97d068-5db0-4674-86ce-8eed39d6e033</id>
+      <masked>false</masked>
+      <name>excerpt</name>
+   </variable>
+   <variable>
+      <defaultValue>'2026-12-10T00:00:00Z'</defaultValue>
+      <description></description>
+      <id>96b691b6-318e-458b-95e8-8f94a3d7a448</id>
+      <masked>false</masked>
+      <name>publishDate</name>
+   </variable>
+</TestCaseEntity>

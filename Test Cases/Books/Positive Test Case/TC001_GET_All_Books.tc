@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>GET semua buku: status 200, list tidak kosong, struktur field lengkap, response time.</description>
+   <name>TC001_GET_All_Books</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cff1979b-4b63-4118-a0c8-0afee90b6f52</testCaseGuid>
+   <variable>
+      <defaultValue>'id,title,description,pageCount,excerpt,publishDate'</defaultValue>
+      <description></description>
+      <id>a2bb0ff6-ac8d-4da6-a08f-0d9551a3b39e</id>
+      <masked>false</masked>
+      <name>expectedFields</name>
+   </variable>
+</TestCaseEntity>

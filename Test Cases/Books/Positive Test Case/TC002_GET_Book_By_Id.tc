@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>GET buku berdasarkan id (Data Driven: 3 data id).</description>
+   <name>TC002_GET_Book_By_Id</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>485c6334-0426-4e1e-b3f0-940120a9c70f</testCaseGuid>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>0ed4969a-8209-40b1-8c3d-79a0ecc6a3e4</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>'Book 1'</defaultValue>
+      <description></description>
+      <id>b66abd5f-ad33-439d-9640-2eb6fd829b29</id>
+      <masked>false</masked>
+      <name>expectedTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'100'</defaultValue>
+      <description></description>
+      <id>351bbef0-2f66-4b12-a2bb-6090f07f677e</id>
+      <masked>false</masked>
+      <name>expectedPageCount</name>
+   </variable>
+</TestCaseEntity>

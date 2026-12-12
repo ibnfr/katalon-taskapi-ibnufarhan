@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>GET buku dengan id yang tidak ada: status 404.</description>
+   <name>TC006_GET_Book_Not_Found</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9ea5b6a0-05b6-4d2a-bd9d-9fccb14a6559</testCaseGuid>
+   <variable>
+      <defaultValue>9999</defaultValue>
+      <description></description>
+      <id>6630ef96-694b-4cab-8305-556d6b1cf3e9</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>'Not Found'</defaultValue>
+      <description></description>
+      <id>d32da53f-d6f6-46ff-b62b-7e23ec4f7b6f</id>
+      <masked>false</masked>
+      <name>expectedTitle</name>
+   </variable>
+</TestCaseEntity>
